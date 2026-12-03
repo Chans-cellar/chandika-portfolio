@@ -4,57 +4,46 @@
       "title": "Galle VR",
       "org": "VR Archives Studio",
       "stack": "Unreal · MetaHuman",
-      "url": "https://www.echoesofgalle.com/",
-      "image": null
+      "url": "https://www.echoesofgalle.com/"
     },
     {
       "title": "Meta 11",
       "org": "Behaviol",
       "stack": "Maya · Unity Pipeline",
-      "url": "https://meta11.com/",
-      "image": null
+      "url": "https://meta11.com/"
     },
     {
       "title": "Hologo Web AR",
       "org": "Hologo",
       "stack": "Blender · Unity",
-      "url": "https://app.hologo.world/",
-      "image": null
+      "url": "https://hologo.world/"
     },
     {
       "title": "Racket-Rumble",
       "org": "Personal Project",
       "stack": "Unity · C#",
-      "url": "https://github.com/Chans-cellar/Racket-Rumble",
-      "image": null
+      "url": "https://github.com/Chans-cellar/Racket-Rumble"
     },
     {
       "title": "Tower-Tangle",
       "org": "Personal Project",
       "stack": "Three.js",
-      "url": "https://tower-tangle.web.app/",
-      "image": null
+      "url": "https://tower-tangle.web.app/"
     },
     {
       "title": "Snake Prototype",
       "org": "Commissioned",
-      "stack": "Unreal Blueprint",
-      "url": "",
-      "image": null
+      "stack": "Unreal Blueprint"
     },
     {
       "title": "ADDICTION",
       "org": "Short Film · BICT — USJ",
-      "stack": "Direction · Lighting",
-      "url": "",
-      "image": null
+      "stack": "Direction · Lighting"
     },
     {
       "title": "Fallen From",
       "org": "Short Film · Freelance",
-      "stack": "Blender · CGI",
-      "url": "",
-      "image": null
+      "stack": "Blender · CGI"
     }
   ]
 }
